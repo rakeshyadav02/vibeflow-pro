@@ -1,0 +1,9 @@
+
+{
+  "name": "VibeFlow Pro",
+  "description": "Autonomous full-stack architect powered by Gemini 3. High-fidelity reasoning, brand generation, and technical verification.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
